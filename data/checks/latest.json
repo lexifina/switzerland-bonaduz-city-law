@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:24:52Z",
+ "generated": "2026-12-04T06:29:10Z",
  "latest": {
   "lexwork-bonaduz-city|switzerland/graubunden/bonaduz/acts": {
    "attempt": 1,
@@ -23,11 +23,11 @@
     "repo": 29,
     "source_in_scope": 29
    },
-   "check_id": "ch-lexwork-bonaduz-city-20261203T055716Z",
+   "check_id": "ch-lexwork-bonaduz-city-20261204T055830Z",
    "commits": null,
    "corpus": "switzerland/graubunden/bonaduz/acts",
    "error": null,
-   "finished": "2026-12-03T05:57:34Z",
+   "finished": "2026-12-04T05:58:48Z",
    "flags": [],
    "gap": 1,
    "note": "bonaduz.tlex.ch: index of 30 acts (30 in force); held 29; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 5 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -47,7 +47,7 @@
    },
    "snapshot": "30 entries, 30 in force (bonaduz.tlex.ch)",
    "source": "lexwork-bonaduz-city",
-   "started": "2026-12-03T05:57:16Z",
+   "started": "2026-12-04T05:58:30Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
