@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:08:33Z",
+ "generated": "2026-12-14T15:09:00Z",
  "latest": {
   "lexwork-bonaduz-city|switzerland/graubunden/bonaduz/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-bonaduz-city-20261213T150648Z",
+   "check_id": "ch-lexwork-bonaduz-city-20261214T150656Z",
    "commits": null,
    "corpus": "switzerland/graubunden/bonaduz/acts",
    "error": "RuntimeError: switzerland-bonaduz-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:06:49Z",
+   "finished": "2026-12-14T15:07:00Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-bonaduz-city",
-   "started": "2026-12-13T15:06:48Z",
+   "started": "2026-12-14T15:06:56Z",
    "unexplained": 0,
    "verify": null
   }
