@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bonaduz: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Bonaduz: Systematische Sammlung (bonaduz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Bonaduz: Systematische Sammlung (bonaduz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-bonaduz-city-20261226t212451z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-bonaduz-city-20261223t080932z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-bonaduz-city-20261223t052009z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-bonaduz-city-20261222t150711z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-bonaduz-city-20261222t140950z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-bonaduz-city-20261222t130927z) | lexwork-bonaduz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 06:11](checks/2026-11.md#ch-lexwork-bonaduz-city-20261129t061131z) | lexwork-bonaduz-city | 16 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
 | [2026-11-28 06:18](checks/2026-11.md#ch-lexwork-bonaduz-city-20261128t061849z) | lexwork-bonaduz-city | 18 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
 | [2026-11-27 06:27](checks/2026-11.md#ch-lexwork-bonaduz-city-20261127t062743z) | lexwork-bonaduz-city | 17 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
-| [2026-11-26 06:30](checks/2026-11.md#ch-lexwork-bonaduz-city-20261126t063037z) | lexwork-bonaduz-city | 19 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
-| [2026-11-25 07:02](checks/2026-11.md#ch-lexwork-bonaduz-city-20261125t070218z) | lexwork-bonaduz-city | 18 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
-| [2026-11-24 12:02](checks/2026-11.md#ch-lexwork-bonaduz-city-20261124t120202z) | lexwork-bonaduz-city | 20 | 1 | 0 | 0 | 1 (0) | Änderungen gefunden | — |
 
 ## Selbst prüfen
 
