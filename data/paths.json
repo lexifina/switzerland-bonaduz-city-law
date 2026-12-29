@@ -1,0 +1,52 @@
+{
+"layout": "<part of the systematic collection>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"1-1-1": "1/1-1-1",
+"1-1-2": "1/1-1-2",
+"1-2-1-offentlichkeitsgesetz": "1/1-2-1-offentlichkeitsgesetz",
+"1-2-2": "1/1-2-2",
+"1-6-1-entschadigungsgesetz": "1/1-6-1-entschadigungsgesetz",
+"1-7-1-pg": "1/1-7-1-pg",
+"4-2-1": "4/4-2-1",
+"4-2-2": "4/4-2-2",
+"4-8-1": "4/4-8-1",
+"5-1-1-polg": "5/5-1-1-polg",
+"5-1-2": "5/5-1-2",
+"5-3-1-gemeindefuhrungsstab": "5/5-3-1-gemeindefuhrungsstab",
+"5-5-1": "5/5-5-1",
+"5-5-1-1": "5/5-5-1-1",
+"6-3-1": "6/6-3-1",
+"6-4-1": "6/6-4-1",
+"6-6-1": "6/6-6-1",
+"6-6-2": "6/6-6-2",
+"6-6-3": "6/6-6-3",
+"6-8-1": "6/6-8-1",
+"7-1-1": "7/7-1-1",
+"7-4-1-1": "7/7-4-1-1",
+"7-4-1-1-1-wasserversorgung-abwasserentsorgung-verkehrsanlagen-abfallbewirtschaftung-verwaltungs-und-kanzleigebuhren": "7/7-4-1-1-1-wasserversorgung-abwasserentsorgung-verkehrsanlagen-abfallbewirtschaftung-verwaltungs-und-kanzleigebuhren",
+"7-6-1": "7/7-6-1",
+"7-7-1": "7/7-7-1",
+"7-7-2": "7/7-7-2",
+"8-2-1": "8/8-2-1",
+"9-2-1": "9/9-2-1",
+"9-5-1": "9/9-5-1",
+"9-5-1-1": "9/9-5-1-1"
+},
+"place": [
+[
+"([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"ls-([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"([a-z]+)-[0-9a-z-]+",
+"\\1/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
